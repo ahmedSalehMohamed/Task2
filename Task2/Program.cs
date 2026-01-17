@@ -23,9 +23,9 @@
             while (userOption != "Q")
             {
                 Console.WriteLine("Menu Options:");
-                foreach (var option in options)
+                for (int i=0; i<options.Count;i++)
                 {
-                    Console.WriteLine(option);
+                    Console.WriteLine(options[i]);
                 }
 
                 Console.Write("Enter your choice: ");
@@ -112,6 +112,8 @@
                                     largest = numbers[i];
                                 }
                             }
+                            Console.WriteLine($"largest = {largest}");
+                            
                         }
                         break;
 
